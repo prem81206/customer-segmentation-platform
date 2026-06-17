@@ -1,0 +1,18 @@
+# Node.js dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python dependencies
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+backend/platform.db
+backend/test_api.py
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
